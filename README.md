@@ -10,6 +10,9 @@ Anonymized material for the double-anonymous review of the paper
 | `scores.csv` | Final item-level scores, one row per analyzed response (64 pre-lecture, 43 post-lecture). |
 | `rubric.md` | Scoring rubric and scoring procedure. |
 | `analysis.py` | Reproduces the statistics reported in the paper from `scores.csv`. |
+| `Aula_slides_anon.pdf` | Slides used in the lecture (links to the data-collection forms were removed for anonymity). |
+| `Formulario_pre_anon.pdf` | Pre-lecture form (in Portuguese): consent, demographics, and eight open questions on the concepts. |
+| `Formulario_pos_anon.pdf` | Post-lecture form (in Portuguese): consent, open questions on the concepts, and a lesson evaluation. |
 
 ## scores.csv columns
 
@@ -21,7 +24,7 @@ Anonymized material for the double-anonymous review of the paper
 - `blind_sample_consensus`: 1 if the response belongs to the 25-student blind sample whose scores were agreed between the two human raters.
 - `ai_flagged_sensitivity`: 1 for the five responses excluded in the sensitivity analysis (evident generative-AI use).
 
-Free-text answers are not included to avoid any risk of identifying participants.
+Free-text answers are not included to avoid any risk of identifying participants. The Portuguese rulebook of the board game will be released after the review process.
 
 ## Reproducing the results
 
